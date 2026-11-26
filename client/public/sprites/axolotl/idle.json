@@ -1,0 +1,113 @@
+{
+  "frames": {
+    "restored_0.png": {
+      "frame": {
+        "x": 574,
+        "y": 0,
+        "w": 249,
+        "h": 281
+      },
+      "rotated": false,
+      "trimed": true,
+      "spriteSourceSize": {
+        "x": 139,
+        "y": 132,
+        "w": 388,
+        "h": 413
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      }
+    },
+    "restored_1.png": {
+      "frame": {
+        "x": 305,
+        "y": 0,
+        "w": 269,
+        "h": 288
+      },
+      "rotated": false,
+      "trimed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 126,
+        "w": 401,
+        "h": 414
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      }
+    },
+    "restored_2.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 305,
+        "h": 263
+      },
+      "rotated": false,
+      "trimed": true,
+      "spriteSourceSize": {
+        "x": 109,
+        "y": 151,
+        "w": 414,
+        "h": 414
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      }
+    },
+    "restored_3.png": {
+      "frame": {
+        "x": 0,
+        "y": 263,
+        "w": 295,
+        "h": 246
+      },
+      "rotated": false,
+      "trimed": true,
+      "spriteSourceSize": {
+        "x": 112,
+        "y": 167,
+        "w": 407,
+        "h": 413
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      }
+    },
+    "restored_4.png": {
+      "frame": {
+        "x": 574,
+        "y": 281,
+        "w": 258,
+        "h": 274
+      },
+      "rotated": false,
+      "trimed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 139,
+        "w": 390,
+        "h": 413
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      }
+    }
+  },
+  "meta": {
+    "image": "https://static.seeles.ai/media/video_sprite_webp/video_sprite_ff4c8d1a_b32c_4a3f_981c_a5721c0d760e_1775348069964169090.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": 1
+  }
+}
